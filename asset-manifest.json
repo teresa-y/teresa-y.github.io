@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.03d57e63.css",
-    "main.js": "/static/js/main.cd5dd6fd.js",
+    "main.css": "/static/css/main.931958c4.css",
+    "main.js": "/static/js/main.f60f94ea.js",
     "static/js/453.b360f362.chunk.js": "/static/js/453.b360f362.chunk.js",
     "static/media/visualinterest.png": "/static/media/visualinterest.5fdbac2acc3b684cec0b.png",
     "static/media/heuristicatsbath.gif": "/static/media/heuristicatsbath.b80feafab923015f486e.gif",
@@ -56,13 +56,13 @@
     "static/media/customerhome.png": "/static/media/customerhome.6d980fa3615449c7a021.png",
     "static/media/insp.png": "/static/media/insp.7651a1c6bdeeb6b671e0.png",
     "static/media/bizactivebundles.png": "/static/media/bizactivebundles.e0ad072e1732588f013e.png",
+    "static/media/cmuiff.png": "/static/media/cmuiff.20de985f0b8e837f304d.png",
     "static/media/prototype.png": "/static/media/prototype.5c590a31013c7b244c2f.png",
     "static/media/storyboardp2.png": "/static/media/storyboardp2.bf61262d3451391d4ed6.png",
     "static/media/styleinsp.png": "/static/media/styleinsp.d540f0ec7f6d0686d135.png",
     "static/media/customerbundles.png": "/static/media/customerbundles.ed553f9e154477211f9a.png",
     "static/media/customeriterations.png": "/static/media/customeriterations.1534027273d882f94d43.png",
     "static/media/onboarding.webm": "/static/media/onboarding.21863b4db562d0ab3064.webm",
-    "static/media/cmuiff.png": "/static/media/cmuiff.20de985f0b8e837f304d.png",
     "static/media/storyboardyifei.jpg": "/static/media/storyboardyifei.1298e2db3cdfb29e57d6.jpg",
     "static/media/crazy8teresa.png": "/static/media/crazy8teresa.cb0182d1a7602326b946.png",
     "static/media/customerbundledetails.png": "/static/media/customerbundledetails.2ff7de4258aa33b6c965.png",
@@ -106,6 +106,7 @@
     "static/media/feedback3.png": "/static/media/feedback3.1580d34593ff5f78a447.png",
     "static/media/villagers.jpg": "/static/media/villagers.b479a13764ebf3b54bc6.jpg",
     "static/media/feedback1.png": "/static/media/feedback1.6ee18aea129fcc029a98.png",
+    "static/media/test.png": "/static/media/test.d128f43dd6f9eba7d73b.png",
     "static/media/tp.png": "/static/media/tp.c3b1abf267008d112a2f.png",
     "static/media/storyboard.png": "/static/media/storyboard.133fe859c079ea036168.png",
     "static/media/bizbundlecreator.png": "/static/media/bizbundlecreator.779f27f219ad92a24bf0.png",
@@ -155,12 +156,12 @@
     "static/media/calview3.png": "/static/media/calview3.2a2cd3036859994bb8b8.png",
     "static/media/bridge.png": "/static/media/bridge.6ff816bba022d1eb88e1.png",
     "index.html": "/index.html",
-    "main.03d57e63.css.map": "/static/css/main.03d57e63.css.map",
-    "main.cd5dd6fd.js.map": "/static/js/main.cd5dd6fd.js.map",
+    "main.931958c4.css.map": "/static/css/main.931958c4.css.map",
+    "main.f60f94ea.js.map": "/static/js/main.f60f94ea.js.map",
     "453.b360f362.chunk.js.map": "/static/js/453.b360f362.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.03d57e63.css",
-    "static/js/main.cd5dd6fd.js"
+    "static/css/main.931958c4.css",
+    "static/js/main.f60f94ea.js"
   ]
 }
