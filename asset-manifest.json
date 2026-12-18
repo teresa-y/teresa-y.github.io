@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.116eb947.css",
-    "main.js": "/static/js/main.eaa7fdda.js",
+    "main.js": "/static/js/main.f4a92a58.js",
     "static/js/453.b360f362.chunk.js": "/static/js/453.b360f362.chunk.js",
     "static/media/visualinterest.png": "/static/media/visualinterest.5fdbac2acc3b684cec0b.png",
     "static/media/heuristicatsbath.gif": "/static/media/heuristicatsbath.b80feafab923015f486e.gif",
@@ -132,6 +132,7 @@
     "static/media/midfispinglobe.png": "/static/media/midfispinglobe.202f19c4ad48ed5114c0.png",
     "static/media/customercartphone.png": "/static/media/customercartphone.80b2dc7e9ba663bdc3bf.png",
     "static/media/userflow.png": "/static/media/userflow.f58526d37abc56305383.png",
+    "static/media/Teresa_Yang_Resume_2026.pdf": "/static/media/Teresa_Yang_Resume_2026.b31a4a1e4d2a3afdee43.pdf",
     "static/media/lofi6.png": "/static/media/lofi6.30b3805fcc53e4e680a6.png",
     "static/media/quote.png": "/static/media/quote.a2ee8c81119d00506235.png",
     "static/media/lofi8.png": "/static/media/lofi8.32a71bd2bcf8efb5bf62.png",
@@ -158,11 +159,11 @@
     "static/media/laptop1.png": "/static/media/laptop1.a31d1481fbb563253ae3.png",
     "index.html": "/index.html",
     "main.116eb947.css.map": "/static/css/main.116eb947.css.map",
-    "main.eaa7fdda.js.map": "/static/js/main.eaa7fdda.js.map",
+    "main.f4a92a58.js.map": "/static/js/main.f4a92a58.js.map",
     "453.b360f362.chunk.js.map": "/static/js/453.b360f362.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.116eb947.css",
-    "static/js/main.eaa7fdda.js"
+    "static/js/main.f4a92a58.js"
   ]
 }
