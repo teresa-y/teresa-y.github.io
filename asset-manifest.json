@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.3631b25d.css",
-    "main.js": "/static/js/main.3f84c54f.js",
+    "main.css": "/static/css/main.cd625a4b.css",
+    "main.js": "/static/js/main.eaa7fdda.js",
     "static/js/453.b360f362.chunk.js": "/static/js/453.b360f362.chunk.js",
     "static/media/visualinterest.png": "/static/media/visualinterest.5fdbac2acc3b684cec0b.png",
     "static/media/heuristicatsbath.gif": "/static/media/heuristicatsbath.b80feafab923015f486e.gif",
@@ -154,13 +154,15 @@
     "static/media/calview2.png": "/static/media/calview2.fee09686f6b272d1bdc5.png",
     "static/media/calview3.png": "/static/media/calview3.2a2cd3036859994bb8b8.png",
     "static/media/bridge.png": "/static/media/bridge.6ff816bba022d1eb88e1.png",
+    "static/media/laptop2.png": "/static/media/laptop2.91087f7ba3842c99dbaa.png",
+    "static/media/laptop1.png": "/static/media/laptop1.a31d1481fbb563253ae3.png",
     "index.html": "/index.html",
-    "main.3631b25d.css.map": "/static/css/main.3631b25d.css.map",
-    "main.3f84c54f.js.map": "/static/js/main.3f84c54f.js.map",
+    "main.cd625a4b.css.map": "/static/css/main.cd625a4b.css.map",
+    "main.eaa7fdda.js.map": "/static/js/main.eaa7fdda.js.map",
     "453.b360f362.chunk.js.map": "/static/js/453.b360f362.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.3631b25d.css",
-    "static/js/main.3f84c54f.js"
+    "static/css/main.cd625a4b.css",
+    "static/js/main.eaa7fdda.js"
   ]
 }
